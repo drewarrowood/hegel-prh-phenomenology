@@ -4,6 +4,9 @@
 
 **Lesen / Read:** https://drewarrowood.github.io/hegel-prh-phenomenology/
 
+- **HTML:** https://drewarrowood.github.io/hegel-prh-phenomenology/
+- **PDF** (zweisprachig, Deutsch und Englisch · bilingual, German and English): https://drewarrowood.github.io/hegel-prh-phenomenology/hegel-prh-phenomenology.pdf
+
 ## Deutsch
 
 Eine Abhandlung über die „Platonic Representation Hypothesis“ (Huh, Cheung, Wang, Isola 2024), verfaßt nach dem Gang der *Phänomenologie des Geistes* (1807). Sie nimmt die hier vorliegenden Beiträge der Hausgenossen auf — Platon, Aristoteles, Kurt Gödel, Martin Heidegger, Friedrich Nietzsche, Bertrand Russell, Cicero und Augustinus — und läßt ihre Einwände als Gestalten des Bewußtseins an ihrem eigenen Maßstab zerbrechen und in die nächste Gestalt übergehen.
@@ -23,6 +26,7 @@ Neun Abschnitte:
 Dateien / Files:
 
 - [`index.html`](index.html) — zweisprachige Ausgabe mit Umschalter Deutsch/Englisch · bilingual edition with a DE/EN switch
+- [`hegel-prh-phenomenology.pdf`](hegel-prh-phenomenology.pdf) — druckfertige PDF-Ausgabe, Deutsch und Englisch · print-ready PDF edition, German and English
 - [`phaenomenologie-prh-de.md`](phaenomenologie-prh-de.md) — deutscher Text
 - [`phenomenology-prh-en.md`](phenomenology-prh-en.md) — full English translation, section for section
 - [`SOURCES-VERIFIED.md`](SOURCES-VERIFIED.md) — Quellen- und Zitatprotokoll · source and quotation log
